@@ -39,19 +39,20 @@ def index(state: State) -> Page:
        Takes user input and then takes them from the home page
        to wherever they wanted to go using the websites buttons
        Returns: Page'''
-    return Page(state, [
-        Header("Group Availability Scheduler"),
-        "Find days when your whole group is free!",
-        "Group: " + state.group_name,
-        "Number of people: " + str(len(state.people)),
-        Button("Create / Rename Group", "create_group_page"),
-        Button("Add Person", "add_person_page"),
-        Button("View Group", "view_group"),
-        Button("Edit Availability", "edit_page"),
-        Button("Remove Person", "remove_page"),
-        Button("Check Group Availability", "available"),
-        Button("Edit Group Details", "group_details_page")
-    ])
+return Page(state, [
+    Header("Group Availability Scheduler"),
+    "Find days when your whole group is free!",
+    "Group: " + state.group_name,
+    "Number of people: " + str(len(state.people)),
+
+    Div(Button("Create / Rename Group", "create_group_page")),
+    Div(Button("Add Person", "add_person_page")),
+    Div(Button("View Group", "view_group")),
+    Div(Button("Edit Availability", "edit_page")),
+    Div(Button("Remove Person", "remove_page")),
+    Div(Button("Check Group Availability", "available")),
+    Div(Button("Edit Group Details", "group_details_page"))
+])
 
 
 # -------------------------
